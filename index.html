@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fold Battleship — Dual-Screen Foldable Naval Strategy</title>
+  <style>
+    :root {
+      --bg: #050c18;
+      --panel: #0c1a2e;
+      --border: #1e3a5f;
+      --cyan: #22d3ee;
+      --emerald: #34d399;
+      --text: #f1f5f9;
+      --muted: #94a9c4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #0c1a2e 0%, var(--bg) 65%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+    main {
+      max-width: 720px;
+      width: 100%;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: 0.04em;
+      color: var(--cyan);
+    }
+    .tagline {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.5;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.1rem;
+      color: var(--emerald);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      line-height: 1.7;
+      color: var(--text);
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border: 1px solid var(--cyan);
+      color: var(--cyan);
+    }
+    a.btn.primary {
+      background: var(--cyan);
+      color: var(--bg);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+    footer a { color: var(--cyan); }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <h1>FOLD BATTLESHIP</h1>
+      <p class="tagline">
+        Face-to-face dual-screen Battleship engineered for book-style Android foldables in laptop mode—plus Solo vs. AI Admiral and a Dual-Screen Simulator for any Android phone.
+      </p>
+      <div class="links">
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.techseven.foldbattleship">Get on Google Play</a>
+        <a class="btn" href="privacy.html">Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Highlights</h2>
+      <ul>
+        <li><strong>Simultaneous Dual-Screen Mode:</strong> Inner top screen (Player 1) and outer cover screen (Player 2) stay awake and touch-interactive at the same time in laptop posture.</li>
+        <li><strong>Captain's Command Deck:</strong> Lower inner deck provides live sonar combat log, series scoreboard, rule toggles, and OLED deck dimming.</li>
+        <li><strong>Anti-Peek Tilt Shield:</strong> Automatically hides fleets if the foldable is opened flat mid-battle.</li>
+        <li><strong>Multiple Modes &amp; Tactical Abilities:</strong> Classic, Hit Streak, and Salvo rules, 3×3 Sonar Scan, 3-Cell Torpedo Line, Blitz timers, and 3 AI Admiral difficulty levels.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Package: <code>com.techseven.foldbattleship</code> · <a href="privacy.html">Privacy Policy</a> · <a href="app-ads.txt">app-ads.txt</a></p>
+    </footer>
+  </main>
+</body>
+</html>
