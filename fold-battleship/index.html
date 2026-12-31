@@ -3,68 +3,626 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fold Battleship — Legal &amp; Play Store Documents</title>
-  <meta name="description" content="Privacy Policy, Terms & Conditions, and Google Play documentation for Fold Battleship (com.techseven.foldbattleship)." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2319273b'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23e5a93c' font-family='monospace' font-weight='700' font-size='28'%3ET7%3C/text%3E%3C/svg%3E" />
+  <title>Fold Battleship — Dual-Screen Foldable Naval Strategy</title>
+  <meta name="description" content="Turn your book-style Android foldable into a face-to-face Battleship board in laptop mode. Play simultaneous 2-player dual-screen matches or Solo vs. AI Admiral with Google Play Games achievements and Cloud Save." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="../">
-        <span class="brand-mark">T7</span>
-        <span>Play Store Documents</span>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="brand-home">
+        <img class="brand-icon" src="assets/icon.png" alt="Fold Battleship app icon" width="36" height="36" />
+        <span>Fold Battleship</span>
       </a>
-      <nav class="topbar-nav" aria-label="Fold Battleship Documents">
-        <a href="./" aria-current="page">Overview</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms-conditions.html">Terms &amp; Conditions</a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary">
+        <a href="#dual-screen">Dual-Screen</a>
+        <a href="#modes">Modes</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#play-games">Play Games</a>
+        <a href="#legal">Legal</a>
       </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" id="header-play-cta" href="https://play.google.com/store/apps/details?id=com.techseven.foldbattleship" rel="noopener">
+          Google Play
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main class="container">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../">All Apps</a>
-      <span aria-hidden="true">/</span>
-      <span>Fold Battleship</span>
-    </nav>
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Android Foldables &middot; Dual-Screen Laptop Mode</p>
+          <h1>Face-to-face Battleship on one foldable phone.</h1>
+          <p class="hero-lead">
+            Bend your book-style foldable halfway, set it on a table between two players, and keep both screens awake and touch-interactive at once&mdash;no second phone, no Wi-Fi, and no passing the device back and forth.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" id="hero-play-cta" href="https://play.google.com/store/apps/details?id=com.techseven.foldbattleship" rel="noopener">
+              Download on Google Play
+            </a>
+            <a class="btn" id="hero-screenshots-cta" href="#screenshots">
+              View Screenshots
+            </a>
+          </div>
+          <div class="spec-strip">
+            <div>
+              <div class="spec-value">2 Screens Live</div>
+              <div class="spec-label">Inner + Outer simultaneous touch</div>
+            </div>
+            <div>
+              <div class="spec-value">14 Medals</div>
+              <div class="spec-label">1,000&nbsp;XP &middot; 4&nbsp;Leaderboards</div>
+            </div>
+            <div>
+              <div class="spec-value">Offline Ready</div>
+              <div class="spec-label">2P Tabletop + Solo AI Admiral</div>
+            </div>
+          </div>
+        </div>
 
-    <section class="page-header">
-      <p class="eyebrow">App Documentation</p>
-      <h1>Fold Battleship</h1>
-      <p class="subtitle">
-        Official legal documents and Google Play Store resources for Fold Battleship, developed by TechSeven.
-      </p>
-      <div class="meta-row">
-        <span>Package: <code>com.techseven.foldbattleship</code></span>
+        <div class="hero-showcase">
+          <div class="showcase-stage">
+            <img
+              id="hero-preview-img"
+              src="assets/screenshots/foldable_1_unfolded_laptop_mode_2106x2106.png"
+              alt="Day Naval Chart laptop mode with Player 1 battlefield, Medal Earned toast, brass hinge bar, and Captain's Command Deck below."
+            />
+          </div>
+          <div class="showcase-bar">
+            <div class="showcase-tabs" role="tablist" aria-label="Hero preview views">
+              <button
+                class="showcase-tab is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-hero-src="assets/screenshots/foldable_1_unfolded_laptop_mode_2106x2106.png"
+                data-hero-alt="Day Naval Chart laptop mode with Player 1 battlefield, Medal Earned toast, brass hinge bar, and Captain's Command Deck below."
+                data-hero-caption="Day Naval Chart &middot; Unfolded Laptop Mode"
+              >
+                Laptop Mode
+              </button>
+              <button
+                class="showcase-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-hero-src="assets/screenshots/landscape_2_outer_screen_p2_1920x1080.png"
+                data-hero-alt="Night Chart dark theme battle view for Player 2 Admiral Jade featuring Enemy Radar, connected green hulls, and Torpedo Line."
+                data-hero-caption="Night Chart &middot; Player 2 Admiral Jade"
+              >
+                Night Chart
+              </button>
+              <button
+                class="showcase-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-hero-src="assets/feature-graphic.png"
+                data-hero-alt="Fold Battleship banner showing cyan and emerald naval fleets facing off across a glowing dual-screen fold seam."
+                data-hero-caption="Dual-Screen Naval Strategy"
+              >
+                Artwork
+              </button>
+            </div>
+            <span class="showcase-caption" id="hero-preview-caption">Day Naval Chart &middot; Unfolded Laptop Mode</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="doc-card">
-      <h2>Available Documents</h2>
-      <p>
-        Select a document below to review how Fold Battleship handles data, third-party services, in-app purchases, and terms of use.
-      </p>
-      <div class="link-row" style="margin-top: 20px;">
-        <a class="btn btn-primary" href="privacy.html">Privacy Policy</a>
-        <a class="btn" href="terms-conditions.html">Terms &amp; Conditions</a>
-        <a class="btn" href="https://iqtedar123.github.io/FoldBattleship/">Visit Fold Battleship Website</a>
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.techseven.foldbattleship" rel="noopener">Get on Google Play</a>
+    <!-- Dual-Screen Architecture -->
+    <section class="section" id="dual-screen">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Engineered for Jetpack WindowManager</p>
+          <h2>Three tactile zones built around the fold.</h2>
+          <p>
+            Instead of mirroring one screen, Fold Battleship splits a book-style foldable into two private battlefields and a shared tabletop control deck.
+          </p>
+        </div>
+
+        <div class="zones-grid">
+          <article class="zone-card">
+            <div class="zone-num jade">ZONE 01 &middot; OUTER COVER</div>
+            <h3>Player 2 &mdash; Admiral Jade</h3>
+            <p>
+              Faces your opponent across the table with full touch input. Gravity-sensor orientation automatically flips the outer display upright when set down inverted, backed by a one-tap 180&deg; flip button.
+            </p>
+          </article>
+
+          <article class="zone-card">
+            <div class="zone-num cobalt">ZONE 02 &middot; UPPER INNER</div>
+            <h3>Player 1 &mdash; Captain Cobalt</h3>
+            <p>
+              Stands upright above the horizontal hinge facing Player 1. Both captains view their own 5-ship fleet and Enemy Radar simultaneously without ever peeking across the seam.
+            </p>
+          </article>
+
+          <article class="zone-card">
+            <div class="zone-num brass">ZONE 03 &middot; LOWER INNER</div>
+            <h3>Captain&apos;s Command Deck</h3>
+            <p>
+              Rests flat on the table beneath the brass hinge divider with a live sonar combat log, series scoreboard, game mode switches, Outer Screen toggle, and OLED Dim Deck control.
+            </p>
+          </article>
+        </div>
+
+        <div class="subfeature-strip">
+          <div class="subfeature">
+            <h4>Anti-Peek Tilt Shield</h4>
+            <p>Automatically conceals both fleets if the foldable is opened flat mid-battle so ship positions stay secret.</p>
+          </div>
+          <div class="subfeature">
+            <h4>Adaptive OLED Dimming</h4>
+            <p>Gently dims the waiting player&apos;s display between turns to conserve battery, snapping back to full brightness on impact.</p>
+          </div>
+          <div class="subfeature">
+            <h4>Simultaneous Deployment</h4>
+            <p>Both captains drag-to-place connected warships with live ghost footprints, tap to rotate, or auto-deploy at the same time.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <footer class="doc-footer">
-      <a href="../">&larr; Back to All Apps</a>
-      <div class="footer-links">
+    <!-- Modes & Combat -->
+    <section class="section" id="modes">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Combat Rules &amp; Replayability</p>
+          <h2>Classic naval strategy, upgraded with tactical abilities.</h2>
+          <p>
+            Customize every match with rule variants, sonar tools, and smart AI opponents&mdash;whether you&apos;re playing face-to-face on a foldable or solo on any Android phone.
+          </p>
+        </div>
+
+        <div class="split-grid">
+          <div class="mode-list">
+            <article class="mode-item">
+              <div class="mode-item-head">
+                <h3>Classic, Hit Streak &amp; Salvo</h3>
+                <span class="mode-tag">3 Rule Sets</span>
+              </div>
+              <p>
+                Alternate single shots in Classic, chain bonus turns on direct hits in Hit Streak, or fire one shot per surviving warship each round in Salvo mode.
+              </p>
+            </article>
+
+            <article class="mode-item">
+              <div class="mode-item-head">
+                <h3>3&times;3 Sonar Scan &amp; Torpedo Line</h3>
+                <span class="mode-tag">Tactical Tools</span>
+              </div>
+              <p>
+                Deploy a once-per-match 3&times;3 Sonar Scan to count hidden enemy ship cells or unleash a 3-cell Torpedo Line across enemy waters.
+              </p>
+            </article>
+
+            <article class="mode-item">
+              <div class="mode-item-head">
+                <h3>Solo vs. AI Admiral</h3>
+                <span class="mode-tag">3 Difficulties</span>
+              </div>
+              <p>
+                Challenge Easy, Tactical (hunt-and-target), or Admiral (line-tracking parity) AI on a single screen anytime, with Instant Blitz deployment and 15s / 30s turn timers.
+              </p>
+            </article>
+
+            <article class="mode-item">
+              <div class="mode-item-head">
+                <h3>Dual-Screen Simulator</h3>
+                <span class="mode-tag">Any Android 10+</span>
+              </div>
+              <p>
+                No foldable handy? Preview and play both Player 1 and Player 2 displays stacked across a virtual brass hinge on any standard Android phone or tablet.
+              </p>
+            </article>
+          </div>
+
+          <div class="visual-panel">
+            <img
+              src="assets/screenshots/landscape_1_inner_battle_1920x1080.png"
+              alt="Day Naval Chart side-by-side Enemy Radar and Your Fleet grids for Player 1 with connected warships and tactical abilities."
+              loading="lazy"
+            />
+            <div class="visual-panel-caption">
+              <strong>Naval Chart Edition UI:</strong> Switch between tactile <em>Day Chart</em> (parchment &amp; brass) and <em>Night Chart</em> (abyssal navy) themes with Target-Lock aiming, synchronized hit shockwaves, and custom naval audio/haptics.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Gallery -->
+    <section class="section" id="screenshots">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">In-App Captures &middot; v1.4.0</p>
+          <h2>Screenshots across foldables, tablets, and phones.</h2>
+          <p>
+            Filter by device layout or click any capture to inspect the full-resolution Naval Chart interface.
+          </p>
+        </div>
+
+        <div class="gallery-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Screenshot categories">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All (14)</button>
+            <button class="filter-btn" type="button" data-filter="foldable" aria-pressed="false">Foldables (4)</button>
+            <button class="filter-btn" type="button" data-filter="landscape" aria-pressed="false">Landscape &amp; Tablet (5)</button>
+            <button class="filter-btn" type="button" data-filter="portrait" aria-pressed="false">Phone Portrait (5)</button>
+          </div>
+          <span class="gallery-hint">Click any image to expand</span>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Foldable (4) -->
+          <button class="shot-card" type="button" data-category="foldable" data-src="assets/screenshots/foldable_1_unfolded_laptop_mode_2106x2106.png" data-title="Laptop Mode Battle (Unfolded)" data-desc="Day Naval Chart laptop mode with Player 1 battlefield, Medal Earned toast, brass hinge bar, and Captain's Command Deck below.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/foldable_1_unfolded_laptop_mode_2106x2106.png" alt="Day Naval Chart laptop mode with Player 1 battlefield and Captain's Command Deck." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category foldable">Foldable &middot; 1:1 Unfolded</div>
+              <h3>Laptop Mode Battle</h3>
+              <p>Upper battlefield above the brass hinge with the Captain&apos;s Command Deck below.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="foldable" data-src="assets/screenshots/foldable_2_unfolded_deployment_2688x2016.png" data-title="Unfolded Fleet Deployment" data-desc="Unfolded Naval Chart fleet deployment showing connected cobalt warships, ghost preview, shipyard roster, and Instant Blitz.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/foldable_2_unfolded_deployment_2688x2016.png" alt="Unfolded Naval Chart fleet deployment showing connected cobalt warships and shipyard roster." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category foldable">Foldable &middot; 4:3 Unfolded</div>
+              <h3>Fleet Deployment</h3>
+              <p>Drag-to-place connected warships with live ghost footprints and Instant Blitz.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="foldable" data-src="assets/screenshots/foldable_3_outer_cover_screen_1260x2016.png" data-title="Outer Cover Screen (Player 2)" data-desc="Outer cover display in Night Chart dark theme facing Player 2 in signal jade with Enemy Radar and 3x3 Sonar & Torpedo controls.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/foldable_3_outer_cover_screen_1260x2016.png" alt="Outer cover display in Night Chart dark theme facing Player 2 in signal jade." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category foldable">Foldable &middot; Outer Cover</div>
+              <h3>Outer Cover Display</h3>
+              <p>Night Chart dark theme facing Player 2 with live Enemy Radar and sonar controls.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="foldable" data-src="assets/screenshots/foldable_4_play_games_medals_2106x2106.png" data-title="Play Games Naval Medals Hub" data-desc="Google Play Games Naval Medals Hub showing 14 achievements, XP progress bar, Leaderboards, and Cloud Save sync.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/foldable_4_play_games_medals_2106x2106.png" alt="Google Play Games Naval Medals Hub showing 14 achievements and Cloud Save sync." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category foldable">Foldable &middot; Play Games</div>
+              <h3>Naval Medals Hub</h3>
+              <p>14 achievements, 1,000 XP progress bar, Leaderboards, and Cloud Save status.</p>
+            </div>
+          </button>
+
+          <!-- Landscape & Tablet (5) -->
+          <button class="shot-card" type="button" data-category="landscape" data-src="assets/screenshots/landscape_1_inner_battle_1920x1080.png" data-title="Day Chart Battle View" data-desc="Day Naval Chart side-by-side Enemy Radar and Your Fleet grids for Player 1 with connected warships and tactical abilities.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/landscape_1_inner_battle_1920x1080.png" alt="Day Naval Chart side-by-side Enemy Radar and Your Fleet grids for Player 1." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category">Landscape &middot; 16:9</div>
+              <h3>Day Chart Battle View</h3>
+              <p>Side-by-side Enemy Radar and Your Fleet in warm parchment and cobalt.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="landscape" data-src="assets/screenshots/landscape_2_outer_screen_p2_1920x1080.png" data-title="Night Chart Admiral Jade" data-desc="Night Chart dark theme battle view for Player 2 Admiral Jade featuring Enemy Radar, connected green hulls, and Torpedo Line.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/landscape_2_outer_screen_p2_1920x1080.png" alt="Night Chart dark theme battle view for Player 2 Admiral Jade." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category">Landscape &middot; 16:9</div>
+              <h3>Night Chart Admiral Jade</h3>
+              <p>Low-glare abyssal navy display tuned for Player 2 with connected jade hulls.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="landscape" data-src="assets/screenshots/landscape_3_fleet_deployment_1920x1080.png" data-title="Shipyard Deployment" data-desc="Five connected warships deployed on a Day Naval Chart grid with shipyard status and Lock In Fleet button ready for battle.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/landscape_3_fleet_deployment_1920x1080.png" alt="Five connected warships deployed on a Day Naval Chart grid ready for battle." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category">Landscape &middot; 16:9</div>
+              <h3>Shipyard Deployment</h3>
+              <p>Full 5-ship fleet positioned and ready to lock in before first salvo.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="landscape" data-src="assets/screenshots/landscape_4_play_games_medals_1920x1080.png" data-title="Achievements & Leaderboards" data-desc="Google Play Games Naval Medals overlay displaying unlocked achievements, incremental progress bars, Leaderboards, and Cloud Sync.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/landscape_4_play_games_medals_1920x1080.png" alt="Google Play Games Naval Medals overlay in widescreen layout." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category">Landscape &middot; 16:9</div>
+              <h3>Achievements &amp; Cloud Sync</h3>
+              <p>Widescreen medals hub with incremental progress bars and leaderboard shortcuts.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="landscape" data-src="assets/screenshots/landscape_5_victory_reveal_1920x1080.png" data-title="Victory Fleet Reveal" data-desc="Victory reveal screen showing all five sunk enemy ships, Admiral's Nemesis +100 XP medal banner, accuracy stats, and Rematch.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/landscape_5_victory_reveal_1920x1080.png" alt="Victory reveal screen showing sunk enemy ships and Admiral's Nemesis medal banner." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category">Landscape &middot; 16:9</div>
+              <h3>Victory Fleet Reveal</h3>
+              <p>Full post-battle fleet reveal, accuracy breakdown, medal toast, and one-tap rematch.</p>
+            </div>
+          </button>
+
+          <!-- Phone Portrait (5) -->
+          <button class="shot-card" type="button" data-category="portrait" data-src="assets/screenshots/portrait_1_dual_screen_simulator_1080x1920.png" data-title="Dual-Screen Simulator" data-desc="Naval Chart Dual-Screen Simulator displaying Player 2 Admiral Jade above a brass hinge bar and Player 1 Captain Cobalt below.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/portrait_1_dual_screen_simulator_1080x1920.png" alt="Naval Chart Dual-Screen Simulator showing both Player 2 and Player 1 boards." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category portrait">Portrait &middot; 9:16</div>
+              <h3>Dual-Screen Simulator</h3>
+              <p>Both Player 2 and Player 1 boards previewed across a virtual brass hinge on any phone.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="portrait" data-src="assets/screenshots/portrait_2_battle_radar_1080x1920.png" data-title="Portrait Battle Radar" data-desc="Portrait Day Naval Chart battle radar with sunk ship markers, mini-ship silhouette strip, and 3x3 Sonar & Torpedo buttons.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/portrait_2_battle_radar_1080x1920.png" alt="Portrait Day Naval Chart battle radar with sunk ship markers and tactical controls." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category portrait">Portrait &middot; 9:16</div>
+              <h3>Portrait Battle Radar</h3>
+              <p>One-handed Solo AI battle radar with mini-ship status strip and quick sonar actions.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="portrait" data-src="assets/screenshots/portrait_3_night_chart_deployment_1080x1920.png" data-title="Night Chart Deployment" data-desc="Portrait Night Chart dark mode fleet deployment with connected warships, ghost placement preview, and Auto Deploy controls.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/portrait_3_night_chart_deployment_1080x1920.png" alt="Portrait Night Chart dark mode fleet deployment with connected warships." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category portrait">Portrait &middot; 9:16</div>
+              <h3>Night Chart Deployment</h3>
+              <p>Dark theme portrait deployment with crisp ghost placement indicators.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="portrait" data-src="assets/screenshots/portrait_4_play_games_medals_1080x1920.png" data-title="Portrait Naval Medals" data-desc="Portrait Google Play Games Naval Medals screen with 14 achievements, XP bar, Leaderboards, and Cloud Save status.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/portrait_4_play_games_medals_1080x1920.png" alt="Portrait Google Play Games Naval Medals screen with 14 achievements." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category portrait">Portrait &middot; 9:16</div>
+              <h3>Portrait Naval Medals</h3>
+              <p>Track all 14 Naval Medals, XP milestones, and cloud backup on any phone.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="portrait" data-src="assets/screenshots/portrait_5_victory_1080x1920.png" data-title="Portrait Victory Screen" data-desc="Portrait victory screen revealing all five sunk enemy ships, Deadeye Gunner +100 XP medal toast, and one-tap Rematch.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/portrait_5_victory_1080x1920.png" alt="Portrait victory screen revealing sunk enemy ships and Deadeye Gunner medal." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category portrait">Portrait &middot; 9:16</div>
+              <h3>Portrait Victory Reveal</h3>
+              <p>End-of-match sunk fleet reveal with live medal unlocks and instant rematch.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Play Games Services -->
+    <section class="section" id="play-games">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Google Play Games Services v2</p>
+          <h2>Earn 14 Naval Medals and sync your fleet across devices.</h2>
+          <p>
+            Sign in with Google Play Games to unlock achievements, compete across four naval leaderboards, and back up your career stats with Cloud Save&mdash;or play offline with local medals.
+          </p>
+        </div>
+
+        <div class="pgs-stats">
+          <div class="pgs-stat">
+            <div class="pgs-stat-num">14</div>
+            <h3>Naval Medals (1,000 XP)</h3>
+            <p>From First Broadside and Echo Hunter to Admiral&apos;s Nemesis, Grand Admiral, and Scourge of the Seas.</p>
+          </div>
+          <div class="pgs-stat">
+            <div class="pgs-stat-num">4</div>
+            <h3>Global Leaderboards</h3>
+            <p>Solo AI Victories, Fleet Victories, Sharpshooter Accuracy, and Fastest Fleet Takedown.</p>
+          </div>
+          <div class="pgs-stat">
+            <div class="pgs-stat-num">Cloud</div>
+            <h3>Saved Games Sync</h3>
+            <p>Monotonic conflict-free cloud merging keeps your career record and medals safe across phones and foldables.</p>
+          </div>
+        </div>
+
+        <div class="medals-grid" aria-label="Featured Naval Medals">
+          <div class="medal-chip">
+            <img src="assets/medals/first_blood.png" alt="First Broadside medal" loading="lazy" />
+            <div>
+              <div class="medal-name">First Broadside</div>
+              <div class="medal-xp">25 XP</div>
+            </div>
+          </div>
+          <div class="medal-chip">
+            <img src="assets/medals/sonar_tactician.png" alt="Echo Hunter medal" loading="lazy" />
+            <div>
+              <div class="medal-name">Echo Hunter</div>
+              <div class="medal-xp">50 XP</div>
+            </div>
+          </div>
+          <div class="medal-chip">
+            <img src="assets/medals/torpedo_strike.png" alt="Torpedo Master medal" loading="lazy" />
+            <div>
+              <div class="medal-name">Torpedo Master</div>
+              <div class="medal-xp">75 XP</div>
+            </div>
+          </div>
+          <div class="medal-chip">
+            <img src="assets/medals/dual_screen_duelist.png" alt="Tabletop Tactician medal" loading="lazy" />
+            <div>
+              <div class="medal-name">Tabletop Tactician</div>
+              <div class="medal-xp">50 XP</div>
+            </div>
+          </div>
+          <div class="medal-chip">
+            <img src="assets/medals/sharpshooter.png" alt="Deadeye Gunner medal" loading="lazy" />
+            <div>
+              <div class="medal-name">Deadeye Gunner</div>
+              <div class="medal-xp">100 XP</div>
+            </div>
+          </div>
+          <div class="medal-chip">
+            <img src="assets/medals/blitz_commander.png" alt="Lightning Victory medal" loading="lazy" />
+            <div>
+              <div class="medal-name">Lightning Victory</div>
+              <div class="medal-xp">100 XP</div>
+            </div>
+          </div>
+          <div class="medal-chip">
+            <img src="assets/medals/unsinkable_fleet.png" alt="Ironclad Armada medal" loading="lazy" />
+            <div>
+              <div class="medal-name">Ironclad Armada</div>
+              <div class="medal-xp">100 XP</div>
+            </div>
+          </div>
+          <div class="medal-chip">
+            <img src="assets/medals/admiral_slayer.png" alt="Admiral's Nemesis medal" loading="lazy" />
+            <div>
+              <div class="medal-name">Admiral&apos;s Nemesis</div>
+              <div class="medal-xp">100 XP</div>
+            </div>
+          </div>
+          <div class="medal-chip">
+            <img src="assets/medals/fleet_veteran.png" alt="Grand Admiral medal" loading="lazy" />
+            <div>
+              <div class="medal-name">Grand Admiral</div>
+              <div class="medal-xp">100 XP &middot; 10 Wins</div>
+            </div>
+          </div>
+          <div class="medal-chip">
+            <img src="assets/medals/ship_hunter.png" alt="Scourge of the Seas medal" loading="lazy" />
+            <div>
+              <div class="medal-name">Scourge of the Seas</div>
+              <div class="medal-xp">100 XP &middot; 50 Sunk</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Requirements & Legal -->
+    <section class="section" id="legal">
+      <div class="container legal-grid">
+        <div class="info-panel">
+          <p class="kicker">Compatibility</p>
+          <h3>Device Requirements</h3>
+          <p>
+            <strong>Simultaneous Dual-Screen Mode</strong> requires a book-style Android foldable running <strong>Android 14 (API 34) or higher</strong> that supports Android Jetpack WindowManager Dual-Screen Mode (such as Google Pixel Fold, Pixel 9 Pro Fold, and supported Samsung Galaxy Z Fold devices).
+          </p>
+          <p>
+            <strong>Solo vs. AI Admiral</strong> and the <strong>Dual-Screen Simulator</strong> work on any standard Android phone or tablet running <strong>Android 10 (API 29) or higher</strong>.
+          </p>
+          <p>
+            Free to play with ads, plus an optional one-time <strong>Remove Ads</strong> upgrade via Google Play Billing. Package: <code>com.techseven.foldbattleship</code>.
+          </p>
+        </div>
+
+        <div class="info-panel">
+          <p class="kicker">Legal &amp; Store Documents</p>
+          <h3>Privacy &amp; Terms</h3>
+          <p>
+            Official legal policies for Fold Battleship, hosted alongside the game website in PlayStoreDocuments.
+          </p>
+          <div class="legal-links">
+            <a class="legal-link-card" id="privacy-policy-link" href="privacy.html">
+              <div>
+                <div class="legal-link-title">Privacy Policy</div>
+                <div class="legal-link-sub">Local storage, AdMob, Play Billing &amp; Play Games Services</div>
+              </div>
+              <span class="legal-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a class="legal-link-card" id="terms-conditions-link" href="terms-conditions.html">
+              <div>
+                <div class="legal-link-title">Terms &amp; Conditions</div>
+                <div class="legal-link-sub">License, hardware support, purchases &amp; usage terms</div>
+              </div>
+              <span class="legal-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a class="legal-link-card" id="play-store-link" href="https://play.google.com/store/apps/details?id=com.techseven.foldbattleship" rel="noopener">
+              <div>
+                <div class="legal-link-title">Google Play Store</div>
+                <div class="legal-link-sub">Download Fold Battleship for Android</div>
+              </div>
+              <span class="legal-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Fold Battleship</strong> by TechSeven &middot; <code>com.techseven.foldbattleship</code>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms-conditions.html">Terms &amp; Conditions</a>
         <a href="app-ads.txt">app-ads.txt</a>
+        <a href="../">All Apps</a>
+        <a href="https://techmeister.web.app" rel="noopener">TechMeister</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-shell">
+      <div class="lightbox-top">
+        <span class="lightbox-counter" id="lightbox-counter">1 / 14</span>
+        <div class="lightbox-controls">
+          <button class="lightbox-btn" id="lightbox-prev" type="button" aria-label="Previous screenshot">&larr;</button>
+          <button class="lightbox-btn" id="lightbox-next" type="button" aria-label="Next screenshot">&rarr;</button>
+          <button class="lightbox-btn" id="lightbox-close" type="button" aria-label="Close screenshot viewer">Close</button>
+        </div>
       </div>
-    </footer>
-  </main>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-caption">
+        <div class="lightbox-title" id="lightbox-title"></div>
+        <div class="lightbox-desc" id="lightbox-desc"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
