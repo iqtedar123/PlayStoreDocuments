@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — It happens</title>
+  <meta name="description" content="Privacy Policy for It happens (com.techseven.ithappens), covering local storage, optional location access, Refuge Restrooms, Google Maps & Places, Firebase Auth & Firestore sync, Google AdMob, and Google Play Billing." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../">
+        <span class="brand-mark">T7</span>
+        <span>Play Store Documents</span>
+      </a>
+      <nav class="topbar-nav" aria-label="It happens Documents">
+        <a href="./">Overview</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="delete-account.html">Delete Account</a>
+        <a href="terms-conditions.html">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../">All Apps</a>
+      <span aria-hidden="true">/</span>
+      <a href="./">It happens</a>
+      <span aria-hidden="true">/</span>
+      <span>Privacy Policy</span>
+    </nav>
+
+    <section class="page-header">
+      <p class="eyebrow">Legal Document</p>
+      <h1>Privacy Policy — It happens</h1>
+      <p class="subtitle">
+        How It happens handles location lookups, local passport storage, optional Google Sign-In and Firebase cloud sync, advertising, and in-app purchases.
+      </p>
+      <div class="meta-row">
+        <span><strong>Effective Date:</strong> January 1, 2027</span>
+        <span>Package: <code>com.techseven.ithappens</code></span>
+        <span>Developer: TechSeven</span>
+      </div>
+    </section>
+
+    <article class="doc-card">
+      <p>
+        It happens (<code>com.techseven.ithappens</code>) is developed by <strong>TechSeven</strong>. This Privacy Policy explains how information is collected, stored, and processed when you use the application.
+      </p>
+
+      <h2>1. Information Stored Locally on Your Device</h2>
+      <p>
+        You can use It happens immediately as a <strong>Guest Explorer</strong> without creating an account or signing in. Saved favorite restrooms, visit logs (restroom details, visit timestamps, 1&ndash;5 cleanliness ratings, and personal field notes), collected die-cut passport stamps, recent address search queries (up to 8 entries, which you can clear), appearance preferences (Light, Dark, or System), onboarding state, and your local Ad-Free entitlement cache are stored locally on your device using Android Jetpack DataStore.
+      </p>
+
+      <h2>2. Location Data &amp; Search Services</h2>
+      <p>
+        It happens requests optional <strong>foreground location permission</strong> (approximate or precise GPS via Google Play Services Fused Location Provider) solely to center the map on your area, find nearby public restrooms, and bias address autocomplete results. Location is never accessed in the background and is never sold by TechSeven.
+      </p>
+      <p>
+        When you search nearby or type a street address or city, the app sends the active search coordinates or query text to the following third-party services in order to return results:
+      </p>
+      <ul>
+        <li><strong>Refuge Restrooms API</strong> (<a href="https://www.refugerestrooms.org/" target="_blank" rel="noopener noreferrer">refugerestrooms.org</a>) &mdash; retrieves community-maintained public restroom listings, accessibility attributes, gender-neutral flags, changing-table indicators, and directions.</li>
+        <li><strong>Google Maps SDK &amp; Places SDK for Android</strong> &mdash; renders interactive map tiles and provides live typeahead place/address autocomplete biased near your map view. Subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&apos;s Privacy Policy</a>.</li>
+        <li><strong>Android Platform Geocoder &amp; OpenStreetMap Nominatim</strong> &mdash; resolves typed addresses or landmarks to coordinates, falling back to <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener noreferrer">OpenStreetMap Nominatim</a> if platform geocoding is unavailable.</li>
+      </ul>
+      <p>
+        Tapping <strong>Open in Maps</strong> hands the selected restroom&apos;s coordinates to your device&apos;s installed navigation app via a standard Android <code>geo:</code> intent (or opens Google Maps in your browser as a fallback).
+      </p>
+
+      <h2>3. Optional Google Sign-In &amp; Firebase Cloud Sync</h2>
+      <p>
+        Signing in with Google is completely optional and can be skipped during onboarding or managed anytime in <strong>Profile &amp; Settings</strong>. If you choose to sign in using Android Credential Manager and <strong>Firebase Authentication</strong>, It happens receives your Google account&apos;s Firebase user ID (<code>uid</code>), display name, email address, and profile photo URL.
+      </p>
+      <p>
+        While signed in, your profile summary, saved favorites, visit logs (including cleanliness ratings and notes), collected passport stamps, and Ad-Free status are synced to <strong>Google Cloud Firestore</strong> under a strictly private per-user path (<code>users/{uid}/...</code>). Security rules restrict read and write access solely to your authenticated account; no user passport data is publicly readable by other users.
+      </p>
+      <p>
+        Learn more about Firebase privacy practices at <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a>.
+      </p>
+
+      <h2>4. Advertising &amp; Privacy Consent (Google AdMob &amp; UMP)</h2>
+      <p>
+        Unless you purchase the optional one-time <strong>Remove Ads</strong> upgrade, It happens displays adaptive banner ads provided by <strong>Google AdMob</strong>. The Google Mobile Ads SDK may collect and process device identifiers (such as the Android Advertising ID), IP address / approximate location, app interaction events, and crash/performance diagnostics in order to serve, personalize, and measure ads.
+      </p>
+      <p>
+        Where required by regional privacy laws (including the EEA, UK, Switzerland, and applicable US state frameworks), It happens uses the <strong>Google User Messaging Platform (UMP)</strong> SDK to request consent and lets you review or update your ad privacy choices at any time from <strong>Profile &amp; Settings &rarr; Ad privacy choices</strong>.
+      </p>
+      <p>
+        Learn more about how Google uses partner data at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google&apos;s Privacy &amp; Terms</a>.
+      </p>
+
+      <h2>5. In-App Purchases (Google Play Billing)</h2>
+      <p>
+        It happens offers an optional one-time <strong>Remove Ads</strong> upgrade (<code>remove_ads</code>) with purchase restoration, processed securely by <strong>Google Play Billing</strong>. All payment transactions and billing records are handled exclusively by Google Play; TechSeven does not receive or store your credit card or payment account details.
+      </p>
+
+      <h2 id="data-deletion">6. Data Retention, Control &amp; Account Deletion</h2>
+      <p>
+        <strong>Immediate In-App Deletion (Recommended):</strong> You can delete your account and all associated cloud and local data at any time directly inside <strong>It happens</strong> under <strong>Profile &rarr; Data &amp; Privacy &rarr; Delete account &amp; data</strong> (if signed in with Google) or <strong>Clear local data</strong> (if using Guest Explorer mode). Deleting your account immediately wipes your Cloud Firestore records (profile, saved favorites, visit logs, and passport stamps), removes your Firebase Authentication account (prompting a quick Google re-verification if your session is older), and clears your local Jetpack DataStore cache.
+      </p>
+      <p>
+        <strong>Web / Email Deletion Request:</strong> If you have already uninstalled the app, visit our <a href="delete-account.html">Account &amp; Data Deletion page</a> for step-by-step instructions or email <a href="mailto:mohammedchowdhry@gmail.com">mohammedchowdhry@gmail.com</a> with the subject <strong>&ldquo;It happens — Account &amp; Data Deletion Request&rdquo;</strong> and the Google email address used to sign in. Verified requests are processed and permanently deleted within 30 days. Note that Google Play purchase records remain managed by Google Play under Google&apos;s own retention policies.
+      </p>
+
+      <h2>7. Children&apos;s Privacy</h2>
+      <p>
+        We do not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction). If you believe a child has provided personal information through the app or a third-party service used by the app, please contact us so we can assist and remove the data promptly.
+      </p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect changes in features, third-party SDKs, or legal requirements. Any updates will be posted on this page with a revised effective date.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or wish to exercise your data rights, please contact TechSeven at <a href="mailto:mohammedchowdhry@gmail.com">mohammedchowdhry@gmail.com</a> or via the developer contact listed on the <a href="https://play.google.com/store/apps/details?id=com.techseven.ithappens" target="_blank" rel="noopener noreferrer">Google Play Store listing for It happens</a>.
+      </p>
+    </article>
+
+    <footer class="doc-footer">
+      <a href="./">&larr; It happens Website</a>
+      <div class="footer-links">
+        <a href="delete-account.html">Delete Account</a>
+        <a href="terms-conditions.html">Terms &amp; Conditions</a>
+        <a href="../">All Apps</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

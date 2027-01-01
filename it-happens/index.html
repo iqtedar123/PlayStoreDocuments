@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>It happens — Public Restroom Field Passport for Android</title>
+  <meta name="description" content="Find accessible, gender-neutral, and changing-table public restrooms nearby or anywhere you're headed. Navigate in 1 tap, log visits, ink die-cut Field Passport stamps, and sync optionally across Android phones and foldables." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rubik:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="brand-home">
+        <img class="brand-icon" src="assets/icon.png" alt="It happens app icon" width="36" height="36" />
+        <span>It happens</span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary">
+        <a href="#finder">Finder</a>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#passport">Field Passport</a>
+        <a href="#legal">Legal</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+          <span class="theme-toggle-icon" aria-hidden="true">&#9790;</span>
+          <span class="theme-toggle-text" id="theme-toggle-label">Dark</span>
+        </button>
+        <a class="btn btn-primary btn-sm" id="header-play-cta" href="https://play.google.com/store/apps/details?id=com.techseven.ithappens" target="_blank" rel="noopener noreferrer">
+          Google Play
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Android Phones &amp; Foldables &middot; Restroom Field Passport</p>
+          <h1>Find relief nearby&mdash;and stamp every stop along the way.</h1>
+          <p class="hero-lead">
+            <strong>It happens</strong> pairs a fast, community-powered public restroom finder with a tactile indie field journal. Spot wheelchair-accessible, gender-neutral, and changing-table restrooms near you, launch native Maps in one tap, and collect die-cut passport stamps as you explore.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" id="hero-play-cta" href="https://play.google.com/store/apps/details?id=com.techseven.ithappens" target="_blank" rel="noopener noreferrer">
+              Download on Google Play
+            </a>
+            <a class="btn" id="hero-screenshots-cta" href="#screenshots">
+              View Screenshots
+            </a>
+          </div>
+          <div class="spec-strip">
+            <div>
+              <div class="spec-value">GPS + Places</div>
+              <div class="spec-label">Refuge Restrooms &amp; typeahead search</div>
+            </div>
+            <div>
+              <div class="spec-value">6 Milestones</div>
+              <div class="spec-label">Die-cut stamps &amp; visit notes</div>
+            </div>
+            <div>
+              <div class="spec-value">Offline First</div>
+              <div class="spec-label">Guest mode + optional Cloud Sync</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-stage">
+            <img
+              id="hero-preview-img"
+              src="assets/screenshots/foldable_1_dual_pane_light.png"
+              alt="Hinge-aware dual-pane foldable view in Warm Paper light theme showing interactive Google Map on the left and Starbucks Glen Erin restroom details and earned stamp on the right."
+            />
+            <button class="showcase-stage-btn" id="hero-expand-btn" type="button">Expand</button>
+          </div>
+
+          <div class="showcase-bar">
+            <div class="showcase-tabs" role="tablist" aria-label="Hero preview views">
+              <button
+                class="showcase-tab is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-hero-src="assets/screenshots/foldable_1_dual_pane_light.png"
+                data-hero-alt="Hinge-aware dual-pane foldable view in Warm Paper light theme showing interactive Google Map on the left and Starbucks Glen Erin restroom details and earned stamp on the right."
+                data-hero-caption="Warm Paper &middot; Foldable Dual-Pane Mode"
+              >
+                Foldable Mode
+              </button>
+              <button
+                class="showcase-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-hero-src="assets/screenshots/foldable_2_passport_dark.png"
+                data-hero-alt="Deep Charcoal-Olive dark mode foldable layout pairing the dark Google Map on the left with Your Field Stamp Book on the right."
+                data-hero-caption="Charcoal-Olive &middot; Dark Mode Passport"
+              >
+                Dark Passport
+              </button>
+              <button
+                class="showcase-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-hero-src="assets/feature-graphic.png"
+                data-hero-alt="It happens Restroom Field Passport feature banner showing warm map pin mascot surrounded by terracotta, sage, and teal passport stamps."
+                data-hero-caption="Restroom Field Passport &middot; Feature Graphic"
+              >
+                Artwork
+              </button>
+            </div>
+            <span class="showcase-caption" id="hero-preview-caption">Warm Paper &middot; Foldable Dual-Pane Mode</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Finder Architecture -->
+    <section class="section" id="finder">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Designed for Real-World Relief</p>
+          <h2>Three essentials when you need a restroom right now.</h2>
+          <p>
+            No cluttered social feeds or sign-in walls. Open the map, filter by the amenities you need, and navigate in seconds.
+          </p>
+        </div>
+
+        <div class="zones-grid">
+          <article class="zone-card">
+            <div class="zone-num terracotta">01 &middot; FIND NEARBY OR SEARCH</div>
+            <h3>Live GPS &amp; Typeahead Places</h3>
+            <p>
+              Locate public restrooms around your current GPS coordinates via Fused Location, or type any street, landmark, or city with native Google Places Autocomplete and OpenStreetMap Nominatim fallback.
+            </p>
+          </article>
+
+          <article class="zone-card">
+            <div class="zone-num sage">02 &middot; AMENITY PRECISION</div>
+            <h3>Instant Accessibility Filters</h3>
+            <p>
+              Toggle crisp filter pills for wheelchair <strong>Accessible</strong>, <strong>Gender neutral</strong>, <strong>Changing table</strong>, and <strong>Stamped</strong> spots&mdash;or pan across town and tap <em>Search this area</em>.
+            </p>
+          </article>
+
+          <article class="zone-card">
+            <div class="zone-num teal">03 &middot; ONE-TAP DIRECTIONS</div>
+            <h3>Native Maps Handoff</h3>
+            <p>
+              Inspect community directions inside the building, helpfulness ratings, and past notes, then tap <strong>Open in Maps</strong> to launch turn-by-turn navigation in your preferred installed maps app.
+            </p>
+          </article>
+        </div>
+
+        <div class="subfeature-strip">
+          <div class="subfeature">
+            <h4>Refuge Restrooms API v1</h4>
+            <p>Backed by the community-maintained Refuge Restrooms directory covering accessible and inclusive public restrooms.</p>
+          </div>
+          <div class="subfeature">
+            <h4>Instant Guest Explorer Mode</h4>
+            <p>Skip sign-in on launch and use every map, filter, favorite, and stamp feature locally right out of the box.</p>
+          </div>
+          <div class="subfeature">
+            <h4>In-App Data &amp; Account Control</h4>
+            <p>Clear local data or permanently delete your Google-synced account and Firestore records anytime under Profile &rarr; Data &amp; Privacy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features & Interactive Filter Preview -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Phones, Tablets &amp; Foldables</p>
+          <h2>Built with Jetpack Compose and hinge-aware dual-pane layouts.</h2>
+          <p>
+            Whether you&apos;re searching one-handed on a commute or unfolding a book-style device on a road trip, It happens adapts effortlessly.
+          </p>
+        </div>
+
+        <div class="split-grid">
+          <div class="mode-list">
+            <article class="mode-item">
+              <div class="mode-item-head">
+                <h3>Hinge-Aware Foldable Dual-Pane</h3>
+                <span class="mode-tag">WindowManager</span>
+              </div>
+              <p>
+                Automatically detects vertical hinges and expanded screens using <code>androidx.window</code> and <code>WindowSizeClass</code>, pairing the live map on the left with restroom details or your Passport on the right.
+              </p>
+            </article>
+
+            <article class="mode-item">
+              <div class="mode-item-head">
+                <h3>Cleanliness Ratings &amp; Private Field Notes</h3>
+                <span class="mode-tag">Visit Journal</span>
+              </div>
+              <p>
+                Log visits with a 1&ndash;5 star cleanliness score and personal notes&mdash;like door codes, floor level, or spotless sinks&mdash;so future-you always remembers the best stops.
+              </p>
+            </article>
+
+            <article class="mode-item">
+              <div class="mode-item-head">
+                <h3>Saved Favorites &amp; Optional Cloud Sync</h3>
+                <span class="mode-tag">Firebase Sync</span>
+              </div>
+              <p>
+                Offline-first Jetpack DataStore keeps everything instant locally. Sign in with Google anytime to back up favorites, visit logs, and passport stamps privately to Cloud Firestore.
+              </p>
+            </article>
+
+            <article class="mode-item">
+              <div class="mode-item-head">
+                <h3>Adaptive Banner &amp; One-Time Remove Ads</h3>
+                <span class="mode-tag">Play Billing</span>
+              </div>
+              <p>
+                Free to use with a low-profile adaptive banner and full UMP privacy consent controls, plus an optional one-time <strong>Remove Ads</strong> upgrade with purchase restoration.
+              </p>
+            </article>
+          </div>
+
+          <div class="finder-panel" aria-label="Interactive restroom filter preview">
+            <div class="finder-panel-top">
+              <span class="finder-panel-label">Interactive Filter Preview</span>
+              <span class="finder-count" id="demo-finder-count">Showing 4 of 4 sample stops</span>
+            </div>
+
+            <div class="pill-row" role="group" aria-label="Filter sample restrooms">
+              <button class="filter-pill" type="button" data-amenity="accessible" aria-pressed="false">Accessible</button>
+              <button class="filter-pill" type="button" data-amenity="unisex" aria-pressed="false">Gender neutral</button>
+              <button class="filter-pill" type="button" data-amenity="changing" aria-pressed="false">Changing table</button>
+              <button class="filter-pill" type="button" data-amenity="stamped" aria-pressed="false">Stamped</button>
+            </div>
+
+            <div class="restroom-demo-list" id="demo-restroom-list">
+              <div class="restroom-demo-card" data-accessible="true" data-unisex="true" data-changing="false" data-stamped="true">
+                <div class="restroom-demo-head">
+                  <div>
+                    <div class="restroom-demo-name">Starbucks &middot; Glen Erin</div>
+                    <div class="restroom-demo-addr">Glen Erin Dr, Mississauga, ON &middot; Back hallway past pickup bar</div>
+                  </div>
+                  <span class="dist-chip">0.69 km</span>
+                </div>
+                <div class="amenity-tags">
+                  <span class="amenity-tag stamped">Stamped &times;3</span>
+                  <span class="amenity-tag sage">Accessible</span>
+                  <span class="amenity-tag sage">Gender neutral</span>
+                </div>
+              </div>
+
+              <div class="restroom-demo-card" data-accessible="true" data-unisex="true" data-changing="true" data-stamped="true">
+                <div class="restroom-demo-head">
+                  <div>
+                    <div class="restroom-demo-name">Meadowvale Community Centre</div>
+                    <div class="restroom-demo-addr">6655 Glen Erin Dr &middot; Second floor by the main elevators</div>
+                  </div>
+                  <span class="dist-chip">0.87 km</span>
+                </div>
+                <div class="amenity-tags">
+                  <span class="amenity-tag stamped">Stamped &times;3</span>
+                  <span class="amenity-tag sage">Accessible</span>
+                  <span class="amenity-tag sage">Gender neutral</span>
+                  <span class="amenity-tag sage">Changing table</span>
+                </div>
+              </div>
+
+              <div class="restroom-demo-card" data-accessible="true" data-unisex="false" data-changing="true" data-stamped="false">
+                <div class="restroom-demo-head">
+                  <div>
+                    <div class="restroom-demo-name">Tim Hortons &middot; Financial Dr</div>
+                    <div class="restroom-demo-addr">6966 Financial Dr, Mississauga, ON</div>
+                  </div>
+                  <span class="dist-chip">1.42 km</span>
+                </div>
+                <div class="amenity-tags">
+                  <span class="amenity-tag sage">Accessible</span>
+                  <span class="amenity-tag sage">Changing table</span>
+                  <span class="amenity-tag">4 helpful</span>
+                </div>
+              </div>
+
+              <div class="restroom-demo-card" data-accessible="false" data-unisex="true" data-changing="false" data-stamped="false">
+                <div class="restroom-demo-head">
+                  <div>
+                    <div class="restroom-demo-name">Roastery &amp; Bakery Corner</div>
+                    <div class="restroom-demo-addr">Single-stall unit &middot; Ask barista for keypad code</div>
+                  </div>
+                  <span class="dist-chip">1.65 km</span>
+                </div>
+                <div class="amenity-tags">
+                  <span class="amenity-tag sage">Gender neutral</span>
+                  <span class="amenity-tag">12 helpful</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="finder-empty" id="demo-finder-empty" hidden>
+              No sample stops match all active filters&mdash;tap a pill above to broaden your search.
+            </div>
+
+            <div class="finder-footnote">
+              <strong>Field Passport UI:</strong> Crisp ink borders, Warm Paper light &amp; Charcoal-Olive dark polarity, and monospace distance badges keep urgent info readable at a glance.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Gallery (Real App Captures) -->
+    <section class="section" id="screenshots">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">In-App Captures &middot; v1.0.0</p>
+          <h2>Screenshots across phones, foldables, and tablets.</h2>
+          <p>
+            Filter by device form factor or click any capture to inspect the full-resolution Field Passport interface.
+          </p>
+        </div>
+
+        <div class="gallery-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Screenshot categories">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All (9)</button>
+            <button class="filter-btn" type="button" data-filter="phone" aria-pressed="false">Phone Portrait (5)</button>
+            <button class="filter-btn" type="button" data-filter="foldable" aria-pressed="false">Foldables &amp; 7&Prime; (2)</button>
+            <button class="filter-btn" type="button" data-filter="tablet" aria-pressed="false">Tablet 10&Prime; (2)</button>
+          </div>
+          <span class="gallery-hint">Click any image to expand</span>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Phone Portrait (5) -->
+          <button class="shot-card" type="button" data-category="phone" data-src="assets/screenshots/phone_1_map_finder.png" data-title="Map Finder &amp; Typeahead Search" data-desc="Live GPS and native Google Places typeahead search with Accessible, Gender neutral, and Changing table filters plus nearby restroom cards.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/phone_1_map_finder.png" alt="Phone screenshot showing live Google Map, Google Places typeahead suggestions, amenity filter pills, and nearby restroom cards." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category phone">Phone &middot; 9:16 Portrait</div>
+              <h3>Map Finder &amp; Places Search</h3>
+              <p>Live GPS, native Google Places autocomplete, and instant accessibility filters.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="phone" data-src="assets/screenshots/phone_2_restroom_detail.png" data-title="Restroom Details &amp; 1-Tap Maps" data-desc="Bottom sheet for Meadowvale Community Centre showing accessibility badges, Open in Maps, Log a visit, inside directions, and earned passport stamp.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/phone_2_restroom_detail.png" alt="Phone screenshot showing restroom details sheet with Open in Maps, Log a visit, inside building directions, and circular passport stamp." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category phone">Phone &middot; 9:16 Portrait</div>
+              <h3>Clear Details &amp; 1-Tap Maps</h3>
+              <p>Inside directions, helpfulness count, native Maps handoff, and quick visit logging.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="phone" data-src="assets/screenshots/phone_3_stamp_passport.png" data-title="Field Stamp Book &amp; Milestones" data-desc="Your Field Stamp Book displaying 7 collected circular die-cut stamps in terracotta, sage, and teal inks alongside unlocked Field Milestones.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/phone_3_stamp_passport.png" alt="Phone screenshot of the Restroom Passport screen with die-cut circular stamps and Field Milestones progress." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category phone">Phone &middot; 9:16 Portrait</div>
+              <h3>Collect Field Passport Stamps</h3>
+              <p>Die-cut stamps with visit multipliers, cities explored, and 6 Field Milestones.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="phone" data-src="assets/screenshots/phone_4_favorites_sync.png" data-title="Saved Favorites &amp; Cloud Sync" data-desc="Favorites tab synced to a Google Account with Cloud Passport active, giving one-tap Open in Maps and Log a visit actions for go-to restrooms.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/phone_4_favorites_sync.png" alt="Phone screenshot of the Favorites screen with Cloud Passport sync badge and saved restroom cards." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category phone">Phone &middot; 9:16 Portrait</div>
+              <h3>Saved Favorites &amp; Cloud Sync</h3>
+              <p>Pin reliable go-to stops and optionally sync across devices with Google Sign-In.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="phone" data-src="assets/screenshots/phone_5_dark_mode.png" data-title="Deep Charcoal-Olive Dark Mode" data-desc="Custom dark Google Map styling paired with Deep Charcoal-Olive surfaces, warm terracotta glow pins, and sage accessibility pills for low-glare night use.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/phone_5_dark_mode.png" alt="Phone screenshot showing Deep Charcoal-Olive dark mode with custom dark map tiles and warm terracotta pins." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category phone">Phone &middot; 9:16 Dark Mode</div>
+              <h3>Crafted for Day &amp; Night</h3>
+              <p>Low-glare Deep Charcoal-Olive dark theme with matching custom Google Maps styling.</p>
+            </div>
+          </button>
+
+          <!-- Foldables & 7" (2) -->
+          <button class="shot-card" type="button" data-category="foldable" data-src="assets/screenshots/foldable_1_dual_pane_light.png" data-title="Foldable Dual-Pane (Warm Paper)" data-desc="Hinge-aware 4:3 foldable layout with navigation rail, live Google Map on the left pane, and full restroom details with passport stamp on the right pane.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/foldable_1_dual_pane_light.png" alt="Foldable dual-pane light mode screenshot with navigation rail, map on left, and restroom details on right." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category foldable">Foldable &middot; 4:3 Dual-Pane</div>
+              <h3>Hinge-Aware Foldable Grid</h3>
+              <p>Side navigation rail, interactive map on the left, and restroom details on the right.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="foldable" data-src="assets/screenshots/foldable_2_passport_dark.png" data-title="Foldable Dark Passport View" data-desc="Dark mode foldable dual-pane view pairing the live dark map on the left with Your Field Stamp Book and collected die-cut stamps on the right.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/foldable_2_passport_dark.png" alt="Foldable dark mode screenshot showing dark map on the left and Field Stamp Book on the right." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category foldable">Foldable &middot; 4:3 Dark Mode</div>
+              <h3>Foldables &amp; Dark Passport</h3>
+              <p>Browse your dark-styled map beside your die-cut stamp collection simultaneously.</p>
+            </div>
+          </button>
+
+          <!-- Tablet 10" (2) -->
+          <button class="shot-card" type="button" data-category="tablet" data-src="assets/screenshots/tablet_1_dual_pane_light.png" data-title="10-Inch Tablet Widescreen Light" data-desc="Expanded 16:10 tablet layout in Warm Paper light theme with generous map canvas, instant filters, and side-by-side restroom details.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/tablet_1_dual_pane_light.png" alt="10-inch tablet widescreen light mode screenshot showing Warm Paper map and restroom details side by side." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category tablet">Tablet 10&Prime; &middot; 16:10 Light</div>
+              <h3>Widescreen Tablet Finder</h3>
+              <p>Expansive Warm Paper dual-pane canvas built with Material 3 WindowSizeClass.</p>
+            </div>
+          </button>
+
+          <button class="shot-card" type="button" data-category="tablet" data-src="assets/screenshots/tablet_2_dual_pane_dark.png" data-title="10-Inch Tablet Widescreen Dark" data-desc="Expanded 16:10 tablet layout in Deep Charcoal-Olive dark mode showing dark cartography alongside Your Field Stamp Book.">
+            <div class="shot-thumb">
+              <img src="assets/screenshots/tablet_2_dual_pane_dark.png" alt="10-inch tablet widescreen dark mode screenshot showing dark map and Field Stamp Book side by side." loading="lazy" />
+            </div>
+            <div class="shot-meta">
+              <div class="shot-category tablet">Tablet 10&Prime; &middot; 16:10 Dark</div>
+              <h3>Widescreen Dark Stamp Book</h3>
+              <p>Full tablet split-screen experience in Deep Charcoal-Olive for road trips and travel.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Restroom Field Passport & Milestones -->
+    <section class="section" id="passport">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Collectible Field Journal</p>
+          <h2>Ink die-cut stamps and unlock 6 Field Milestones.</h2>
+          <p>
+            Every time you log a visit, It happens presses a circular die-cut stamp into your Field Stamp Book with deterministic ink color, locality badge, visit multiplier, and date.
+          </p>
+        </div>
+
+        <div class="passport-stats">
+          <div class="passport-stat">
+            <div class="passport-stat-num">6</div>
+            <h3>Field Milestones</h3>
+            <p>Track progress across unique locations, repeat visits, cities explored, accessible spots, and family changing tables.</p>
+          </div>
+          <div class="passport-stat">
+            <div class="passport-stat-num">1&ndash;5 &#9733;</div>
+            <h3>Cleanliness &amp; Notes</h3>
+            <p>Attach star ratings and short field notes to every visit log so your saved spots stay genuinely useful.</p>
+          </div>
+          <div class="passport-stat">
+            <div class="passport-stat-num">Private</div>
+            <h3>Cloud Passport Sync</h3>
+            <p>Optional Google Sign-In backs up your favorites, visits, and stamps privately to your own Firestore path.</p>
+          </div>
+        </div>
+
+        <div class="stamp-sheet" aria-label="Sample die-cut passport stamps">
+          <div class="stamp-sheet-head">
+            <h3>Sample Die-Cut Passport Stamps</h3>
+            <span class="stamp-sheet-sub">Terracotta &middot; Sage &middot; Teal ink &middot; Deterministic hand-stamped angle</span>
+          </div>
+          <div class="stamps-row">
+            <div class="stamp-seal stamp-seal--terracotta" style="--stamp-rot: -5deg;">
+              <span class="stamp-count">&times;3</span>
+              <span class="stamp-city">MISSISSAUGA</span>
+              <span class="stamp-place">Starbucks &middot; Glen Erin</span>
+              <span class="stamp-date">31 DEC 26</span>
+            </div>
+            <div class="stamp-seal stamp-seal--sage" style="--stamp-rot: 4deg;">
+              <span class="stamp-count">&times;2</span>
+              <span class="stamp-city">TORONTO</span>
+              <span class="stamp-place">Homesense Mavis</span>
+              <span class="stamp-date">28 DEC 26</span>
+            </div>
+            <div class="stamp-seal stamp-seal--teal" style="--stamp-rot: -3deg;">
+              <span class="stamp-city">OAKVILLE</span>
+              <span class="stamp-place">Sheridan College</span>
+              <span class="stamp-date">24 DEC 26</span>
+            </div>
+            <div class="stamp-seal stamp-seal--sage" style="--stamp-rot: 5deg;">
+              <span class="stamp-count">&times;4</span>
+              <span class="stamp-city">MISSISSAUGA</span>
+              <span class="stamp-place">Tim Hortons</span>
+              <span class="stamp-date">21 DEC 26</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="milestones-grid" aria-label="Field Milestones">
+          <div class="milestone-chip">
+            <span class="milestone-badge" aria-hidden="true">01</span>
+            <div>
+              <div class="milestone-name">First Relief</div>
+              <div class="milestone-desc">Collect your very first restroom stamp.</div>
+              <div class="milestone-target">Target: 1 unique stamp</div>
+            </div>
+          </div>
+
+          <div class="milestone-chip">
+            <span class="milestone-badge" aria-hidden="true">02</span>
+            <div>
+              <div class="milestone-name">Neighborhood Scout</div>
+              <div class="milestone-desc">Stamp 5 different public restrooms.</div>
+              <div class="milestone-target">Target: 5 unique stamps</div>
+            </div>
+          </div>
+
+          <div class="milestone-chip">
+            <span class="milestone-badge" aria-hidden="true">03</span>
+            <div>
+              <div class="milestone-name">Seasoned Regular</div>
+              <div class="milestone-desc">Log 10 total restroom visits.</div>
+              <div class="milestone-target">Target: 10 logged visits</div>
+            </div>
+          </div>
+
+          <div class="milestone-chip">
+            <span class="milestone-badge" aria-hidden="true">04</span>
+            <div>
+              <div class="milestone-name">City Hopper</div>
+              <div class="milestone-desc">Collect stamps across 3 different cities.</div>
+              <div class="milestone-target">Target: 3 cities</div>
+            </div>
+          </div>
+
+          <div class="milestone-chip">
+            <span class="milestone-badge" aria-hidden="true">05</span>
+            <div>
+              <div class="milestone-name">Accessibility Ally</div>
+              <div class="milestone-desc">Visit 3 wheelchair-accessible spots.</div>
+              <div class="milestone-target">Target: 3 accessible stamps</div>
+            </div>
+          </div>
+
+          <div class="milestone-chip">
+            <span class="milestone-badge" aria-hidden="true">06</span>
+            <div>
+              <div class="milestone-name">Family Field Pro</div>
+              <div class="milestone-desc">Stamp a restroom with a changing table.</div>
+              <div class="milestone-target">Target: 1 changing-table stamp</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Requirements & Legal -->
+    <section class="section" id="legal">
+      <div class="container legal-grid">
+        <div class="info-panel">
+          <p class="kicker">Compatibility</p>
+          <h3>Device Requirements</h3>
+          <p>
+            <strong>It happens</strong> runs on Android phones, tablets, and book-style foldables running <strong>Android 8.0 (API 26) or higher</strong>, with adaptive Material You monochrome launcher icons on Android 13+ and hinge-aware dual-pane layouts on large and foldable displays.
+          </p>
+          <p>
+            Location permission is optional&mdash;you can search any street, neighborhood, or city manually without sharing GPS. Signing in with Google is also optional for Cloud Firestore backup, and full account &amp; data deletion is built directly into <strong>Profile &rarr; Data &amp; Privacy</strong>.
+          </p>
+          <p>
+            Free to download with adaptive banner ads, plus an optional one-time <strong>Remove Ads</strong> upgrade via Google Play Billing. Package: <code>com.techseven.ithappens</code>.
+          </p>
+        </div>
+
+        <div class="info-panel">
+          <p class="kicker">Legal &amp; Store Documents</p>
+          <h3>Privacy, Terms &amp; Account Deletion</h3>
+          <p>
+            Official legal policies and account deletion instructions for It happens, hosted alongside the app website in PlayStoreDocuments.
+          </p>
+          <div class="legal-links">
+            <a class="legal-link-card" id="privacy-policy-link" href="privacy.html">
+              <div>
+                <div class="legal-link-title">Privacy Policy</div>
+                <div class="legal-link-sub">Location, Refuge Restrooms, Firebase sync, AdMob &amp; Play Billing</div>
+              </div>
+              <span class="legal-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a class="legal-link-card" id="terms-conditions-link" href="terms-conditions.html">
+              <div>
+                <div class="legal-link-title">Terms &amp; Conditions</div>
+                <div class="legal-link-sub">License, restroom listing disclaimer, purchases &amp; usage terms</div>
+              </div>
+              <span class="legal-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a class="legal-link-card" id="delete-account-link" href="delete-account.html">
+              <div>
+                <div class="legal-link-title">Delete Account &amp; Data</div>
+                <div class="legal-link-sub">In-app immediate deletion &amp; web/email deletion instructions</div>
+              </div>
+              <span class="legal-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a class="legal-link-card" id="play-store-link" href="https://play.google.com/store/apps/details?id=com.techseven.ithappens" target="_blank" rel="noopener noreferrer">
+              <div>
+                <div class="legal-link-title">Google Play Store</div>
+                <div class="legal-link-sub">Download It happens for Android</div>
+              </div>
+              <span class="legal-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>It happens</strong> by TechSeven &middot; <code>com.techseven.ithappens</code>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms-conditions.html">Terms &amp; Conditions</a>
+        <a href="delete-account.html">Delete Account</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+        <a href="../">All Apps</a>
+        <a href="https://techmeister.web.app" target="_blank" rel="noopener noreferrer">TechMeister</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-shell">
+      <div class="lightbox-top">
+        <span class="lightbox-counter" id="lightbox-counter">1 / 9</span>
+        <div class="lightbox-controls">
+          <button class="lightbox-btn" id="lightbox-prev" type="button" aria-label="Previous screenshot">&larr;</button>
+          <button class="lightbox-btn" id="lightbox-next" type="button" aria-label="Next screenshot">&rarr;</button>
+          <button class="lightbox-btn" id="lightbox-close" type="button" aria-label="Close screenshot viewer">Close</button>
+        </div>
+      </div>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-caption">
+        <div class="lightbox-title" id="lightbox-title"></div>
+        <div class="lightbox-desc" id="lightbox-desc"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
